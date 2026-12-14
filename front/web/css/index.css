@@ -281,3 +281,40 @@ main {
     height: 220px;
   }
 }
+
+.banners {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 16px;
+}
+
+.foto {
+  flex: 1 1 calc(25% - 16px);
+  min-width: 0;
+}
+
+.foto img {
+  display: block;
+  width: 100%;
+  height: clamp(140px, 20vw, 240px);
+  object-fit: cover;
+  border-radius: 24px;
+}
+
+
+@media (max-width: 480px) {
+  .banners {
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .foto {
+    flex-basis: calc(50% - 10px);
+  }
+
+  .foto img {
+    height: 140px;
+    border-radius: 16px;
+  }
+}

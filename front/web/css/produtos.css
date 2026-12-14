@@ -67,6 +67,25 @@ header img {
   cursor: pointer;
 }
 
+.banners {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 16px;
+}
+
+.banner {
+  flex: 1 1 calc(25% - 16px);
+  min-width: 0;
+}
+
+.banner img {
+  display: block;
+  width: 100%;
+  height: clamp(140px, 20vw, 240px);
+  object-fit: cover;
+  border-radius: 24px;
+}
 
 .produtos {
   display: flex;
@@ -150,6 +169,10 @@ main {
 }
 
 @media (max-width: 768px) {
+  .banner {
+    flex-basis: calc(50% - 16px);
+  }
+
   header {
     min-height: auto;
     flex-wrap: wrap;
@@ -176,6 +199,20 @@ main {
 }
 
 @media (max-width: 480px) {
+  .banners {
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .banner {
+    flex-basis: calc(50% - 10px);
+  }
+
+  .banner img {
+    height: 140px;
+    border-radius: 16px;
+  }
+
   header {
     padding: 12px 8px;
   }
