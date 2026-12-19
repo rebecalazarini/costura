@@ -9,7 +9,7 @@
 <body>
     
     <header>
-        <img src="./docs/logo.png" alt="Logo da loja" />
+        <!-- <img src="./docs/logo.png" alt="Logo da loja" /> -->
     
         <div class="menu">
             <button onclick="window.location.href='index.html'">Home</button>
@@ -26,8 +26,14 @@
 
      <div class="boas-vindas">
          <h2>Bem-vindo à Lu Art & Costura!</h2>
-        
-         <img src="./docs/banner.jpeg" alt="Banner da loja" class="banner" />
+         
+        <video id="video-banner" autoplay muted loop playsinline>
+            <source src="./docs/video-banner.mp4" type="video/mp4">
+        </video>
+
+        <button id="audioBtn" onclick="alternarAudio()">
+        🔇 Ativar som do vídeo
+        </button>
      </div>
 
       <div class="produtos">
@@ -36,7 +42,7 @@
 
         <main>
             <div class="produto">
-                <img src="./docs/bolsa.jpg">
+                <img src="">
                 <h2>Produto 1</h2>
                 <p>R$ </p>
                 <button id="botao_produto" onclick="window.location.href='carrinho.html'">Adicionar ao carrinho</button>
@@ -44,7 +50,7 @@
             </div>
 
             <div class="produto">
-                <img src="./docs/vestido.jpg">
+                <img src="">
                 <h2>Produto 2</h2>
                 <p>R$</p>
                 <button  id="botao_produto"  onclick="window.location.href='carrinho.html'">Adicionar ao carrinho</button>
@@ -52,7 +58,7 @@
             </div>
 
             <div class="produto">
-                <img src="./docs/camisa.jpg" >
+                <img src="" >
                 <h2>Produto 3</h2>
                 <p>R$</p>
                 <button id="botao_produto"  onclick="window.location.href='carrinho.html'">Adicionar ao carrinho</button>
@@ -60,7 +66,7 @@
             </div>
 
               <div class="produto">
-                <img src="./docs/vestido.jpg">
+                <img src="">
                 <h2>Produto 4</h2>
                 <p>R$</p>
                 <button id="botao_produto"  onclick="window.location.href='carrinho.html'">Adicionar ao carrinho</button>
@@ -68,7 +74,7 @@
             </div>
 
             <div class="produto">
-                <img src="./docs/camisa.jpg">
+                <img src="">
                 <h2>Produto 5</h2>
                 <p>R$</p>
                 <button id="botao_produto"  onclick="window.location.href='carrinho.html'">Adicionar ao carrinho</button>
@@ -189,6 +195,7 @@
             <p>&copy; 2026 Lu Art & Costura. Todos os direitos reservados.</p>
         </footer>
        
+        <script src="./js/index.js"></script>
 
 </body>
 </html>
