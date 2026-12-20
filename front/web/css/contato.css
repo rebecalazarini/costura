@@ -12,7 +12,7 @@ body {
 }
 
 header {
-  background-color: rgb(0, 255, 255);
+  background-color:#98faed;
   width: 100%;
   min-height: 100px;
   display: flex;
@@ -43,15 +43,20 @@ header img {
 }
 
 .menu button{
-  background-color: #B3A6CF;
-  margin: 0;
-  padding: 10px clamp(10px, 2vw, 20px);
-  border: none;
-  color: rgb(255, 255, 255); 
-  font-weight: bold; 
-  cursor: pointer;
-  border-radius: 5px;
-  border: 2px solid rgb(0, 0, 0);
+  padding: 12px 30px;
+    border: 3px solid transparent;
+    border-radius: 10px;
+    background:
+        linear-gradient(#98faed, #98faed) padding-box,
+        linear-gradient(300deg, #00FFFF, #B51D75) border-box; /* degrade nas bordas */
+    color: #000000;
+    cursor: pointer;
+}
+button:hover {
+    background:
+        linear-gradient(300deg, #00FFFF, #B51D75) padding-box,
+        linear-gradient(#82d3c8, #82d3c8) border-box; /* degrade nas bordas */
+    color: #ffffff;
 }
 
 .carrinho button {
@@ -65,6 +70,90 @@ header img {
   width: 47px;
   height: 40px;
   cursor: pointer;
+}
+
+.contato {
+  min-height: calc(100vh - 100px);
+  display: grid;
+  place-items: center;
+  padding: 48px 20px;
+  background: linear-gradient(135deg, #f7ffff 0%, #ffffff 50%, #f6fbff 100%);
+}
+
+.contato-card {
+  width: min(520px, 100%);
+  padding: 44px 36px;
+  text-align: center;
+  background: #ffffff;
+  border: 2px solid #98faed;
+  border-radius: 24px;
+  box-shadow: 0 16px 40px rgba(0, 145, 145, 0.12);
+}
+
+.contato-icon {
+  width: 72px;
+  height: 72px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: #25d366;
+}
+
+.contato-icon svg {
+  width: 40px;
+  height: 40px;
+  fill: #ffffff;
+}
+
+.contato-eyebrow {
+  margin-bottom: 8px;
+  color: #138b65;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.contato-card h1 {
+  font-size: clamp(28px, 7vw, 42px);
+  margin-bottom: 14px;
+}
+
+.contato-texto {
+  max-width: 390px;
+  margin: 0 auto 28px;
+  color: #555555;
+  line-height: 1.6;
+}
+
+.whatsapp-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 58px;
+  padding: 14px 22px;
+  border-radius: 12px;
+  background: #25d366;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.whatsapp-button svg {
+  width: 26px;
+  height: 26px;
+  fill: currentColor;
+}
+
+.whatsapp-button:hover {
+  background: #1ebe5b;
+  color: #ffffff;
+  transform: translateY(-2px);
 }
 
 .footer {
@@ -108,4 +197,15 @@ header img {
   .carrinho img {
     width: 42px;
   }
+
+  .contato {
+    min-height: calc(100vh - 128px);
+    padding: 24px 12px;
+  }
+
+  .contato-card {
+    padding: 34px 20px;
+    border-radius: 18px;
+  }
 }
+

@@ -6,7 +6,7 @@ function alternarAudio() {
     video.muted = !video.muted;
 
     if (video.muted) {
-        botao.innerHTML = "🔇 Ativar som";
+        botao.innerHTML = "🔇 Ativar som do vídeo";
     } else {
         botao.innerHTML = "🔊 Desativar som";
     }

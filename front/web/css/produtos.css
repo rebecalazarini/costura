@@ -99,6 +99,8 @@ button:hover {
   justify-content: center;
   gap: 20px; 
   padding: 20px; 
+  width: 100%;
+  flex: 0 0 100%;
 }
 
 .produtos h1 {
