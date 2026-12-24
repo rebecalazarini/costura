@@ -12,7 +12,7 @@ body {
 }
 
 header {
-  background-color: #98faed;
+  background-color: #b9d6ea;
   width: 100%;
   min-height: 100px;
   display: flex;
@@ -43,21 +43,19 @@ header img {
 }
 
 .menu button{
-  padding: 12px 30px;
+  padding: 12px;
     border: 3px solid transparent;
     border-radius: 10px;
-    background:
-        linear-gradient(#98faed, #98faed) padding-box,
-        linear-gradient(300deg, #00FFFF, #B51D75) border-box; /* degrade nas bordas */
     color: #000000;
     cursor: pointer;
+    background: #b9d6ea;
 }
-button:hover {
+.menu button:hover {
     background:
-        linear-gradient(300deg, #00FFFF, #B51D75) padding-box,
-        linear-gradient(#82d3c8, #82d3c8) border-box; /* degrade nas bordas */
+        linear-gradient(300deg, #abdad7, #1d97b5) padding-box;
     color: #ffffff;
 }
+
 
 .carrinho button {
   border: none;
@@ -144,7 +142,6 @@ main {
   font-weight: bold; 
   cursor: pointer;
   border-radius: 5px;
-  border: 2px solid rgb(0, 0, 0);
   max-width: 100%;
 }
 
@@ -168,7 +165,7 @@ main {
 }
 
 .footer {
-  background-color: rgb(0, 255, 255);
+  background-color: #b9d6ea;
   color: #000000;
   text-align: center;
   padding: 10px;

@@ -12,7 +12,7 @@ body {
 }
 
 header {
-  background-color:#98faed;
+  background-color:#b9d6ea;
   width: 100%;
   min-height: 100px;
   display: flex;
@@ -43,21 +43,19 @@ header img {
 }
 
 .menu button{
-  padding: 12px 30px;
+  padding: 12px;
     border: 3px solid transparent;
     border-radius: 10px;
-    background:
-        linear-gradient(#98faed, #98faed) padding-box,
-        linear-gradient(300deg, #00FFFF, #B51D75) border-box; /* degrade nas bordas */
     color: #000000;
     cursor: pointer;
+    background: #b9d6ea;
 }
-button:hover {
+.menu button:hover {
     background:
-        linear-gradient(300deg, #00FFFF, #B51D75) padding-box,
-        linear-gradient(#82d3c8, #82d3c8) border-box; /* degrade nas bordas */
+        linear-gradient(300deg, #abdad7, #1d97b5) padding-box;
     color: #ffffff;
 }
+
 
 .carrinho button {
   border: none;
@@ -97,7 +95,7 @@ button:hover {
   place-items: center;
   margin: 0 auto 18px;
   border-radius: 50%;
-  background: #25d366;
+  background: #ca8ce7;
 }
 
 .contato-icon svg {
@@ -136,7 +134,7 @@ button:hover {
   min-height: 58px;
   padding: 14px 22px;
   border-radius: 12px;
-  background: #25d366;
+  background: #9325d3;
   color: #ffffff;
   font-size: 18px;
   font-weight: bold;
