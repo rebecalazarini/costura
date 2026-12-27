@@ -137,7 +137,7 @@ main {
 #botao_produto {
   background-color: #ADD8E6;
   margin: 5px;
-  padding: 10px 10px;
+  padding: 5px 5px;
   color: rgb(0, 0, 0); 
   font-weight: bold; 
   cursor: pointer;
@@ -189,19 +189,30 @@ main {
 
   main,
   .produtos {
-    padding: 12px;
+    gap: 12px;
   }
 
   .produto,
   .produtos_gerais {
-    flex-basis: min(180px, calc(50% - 10px));
+    flex: 0 1 calc(50% - 12px);
+    max-width: 200px;
+    padding: 8px;
   }
 
-  .produto img,
-  .produtos_gerais img {
-    height: clamp(140px, 35vw, 180px);
   }
-}
+
+  .produto h2,
+  .produtos_gerais h2 {
+    font-size: 14px;
+  }
+
+   .produto img,
+  .produtos_gerais img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+  }
+
 
 @media (max-width: 480px) {
   .banners {
@@ -240,23 +251,16 @@ main {
     width: 42px;
   }
 
-  .produto,
-  .produtos_gerais {
-    flex-basis: 100%;
-    max-width: 300px;
-  }
-
-  .produto img,
+   .produto img,
   .produtos_gerais img {
-    height: 220px;
+    height: 120px;
   }
 
-  .produtos2 {
-    padding: 12px 0 0;
+ .produtos2 {
+    padding: 20px 0 0;
   }
-
-  #botao_produto {
-    width: 100%;
+ #botao_produto {
+    width: 90%;
     margin: 5px 0;
   }
 }
