@@ -29,10 +29,10 @@ header h1 {
 }
 
 header img {
-  width: clamp(110px, 15vw, 160px);
-  height: auto;
-  max-height: 100px;
-  object-fit: contain;
+  width: clamp(40px, 15vw, 110px);
+  height: clamp(40px, 15vw, 110px);
+  object-fit: cover;
+  border-radius: 50%;
 }
 
 .menu {
@@ -184,8 +184,11 @@ main {
   }
 
   header img {
-    width: 120px;
-  }
+  width: clamp(110px, 15vw, 160px);
+  height: clamp(110px, 15vw, 160px);
+  object-fit: cover;
+  border-radius: 50%;
+}
 
   main,
   .produtos {
@@ -232,10 +235,6 @@ main {
 
   header {
     padding: 12px 8px;
-  }
-
-  header img {
-    width: 100px;
   }
 
   .menu {
